@@ -1,0 +1,13 @@
+/* The download page: one tall section that grows with its content at every width. */
+main > .section.dl { height: auto; min-height: calc(100svh - var(--bar, 0px)); }
+.dl .wrap { gap: var(--s-6); }
+.dl .section-head { display: grid; gap: var(--s-4); justify-items: start; }
+.dl__title { font: var(--display-weight) clamp(40px, 3vw + 24px, 64px)/1.04 var(--font-display); letter-spacing: var(--display-tracking); }
+.dl__grid { align-items: stretch; }
+.dl__os { font: 500 var(--t-card)/1.3 var(--font-text); letter-spacing: -0.01em; }
+.dl__btn { margin-top: var(--s-4); align-self: flex-start; }
+.dl__steps { list-style: decimal; margin: var(--s-5) 0 0; padding-left: 1.25em; display: grid; gap: var(--s-3); color: var(--ink); max-width: 60ch; }
+.dl__steps code, .dl__notes code { font: 400 14px/1.4 var(--font-mono); background: var(--surface); padding: 1px 6px; border-radius: 6px; overflow-wrap: anywhere; }
+.dl__notes { display: grid; gap: var(--s-4); max-width: 72ch; padding-top: var(--s-6); border-top: 1px solid var(--line); }
+@media (max-width: 639px) { .dl__btn { align-self: stretch; } }
+.dl__steps li { padding-left: 4px; } .dl__steps li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
